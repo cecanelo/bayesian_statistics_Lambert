@@ -1,0 +1,6 @@
+# Copyrighted book material
+*.pdf
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
